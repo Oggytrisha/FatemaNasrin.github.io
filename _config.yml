@@ -13,7 +13,7 @@ title                    : "Fatema [Your Last Name]"
 title_separator          : "-"
 name                     : &name "Fatema [Your Last Name]"
 description              : &description "Doctoral candidate in Educational Leadership, Policy & Technology Studies at The University of Alabama, researching physiological computing and children's visual attention in K-12 computer science education."
-url                      : https://your-username.github.io  # TODO: replace "your-username" with your GitHub username
+url                      : https://FatemaNasrin.github.io # TODO: replace "your-username" with your GitHub username
                                                            # or if you already have some other page hosted on Github then use "https://[your GitHub username].github.io/[Your Repo Name]"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "FatemaNasrin.github.io"  # TODO: same username as above
